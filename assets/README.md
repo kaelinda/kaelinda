@@ -1,21 +1,14 @@
-# GitHub Profile Visual Assets
+# GitHub profile artwork
 
-This directory contains the visuals used in [Kaelinda's profile README](../README.md).
+[Kaelinda’s profile](../README.md) uses editable, self-contained SVGs. The name and tagline are text. The blue and mint lines echo the wave in the Mic Phone illustration.
 
-| File | Description |
-| --- | --- |
-| `hero-dark.svg` | Dark-mode banner (1200 × 420) |
-| `hero-light.svg` | Light-mode banner (1200 × 420) |
-| `aicoder-mark.svg` | AICoder's approved A symbol, reproduced from the owner's brand source |
+| Artwork | Size | Use |
+| --- | --- | --- |
+| [Light](hero-light.svg) · [Dark](hero-dark.svg) | 1200 × 408 | Wide banner |
+| [Light](hero-compact-light.svg) · [Dark](hero-compact-dark.svg) | 720 × 360 | Compact banner for viewports up to 640 px |
+| [Ai](aicoder-mark.svg) | 512 × 512 | Light-background symbol |
+| [Project illustrations](projects/) | 48 × 48 | Links to the four featured projects |
 
-## Design decisions
+The AICoder / AI 码人士 mark uses the flat Ai ligature approved in brand revision `b2238e28598b5b506ced629845a2a3aa79a5dfb6`. Keep its three paths, transparent star and theme colors intact. The project illustrations belong to this page.
 
-- Static, self-hosted SVG; no analytics, third-party statistics endpoint, script or remote font dependency.
-- GitHub `<picture>` switches the banner with the viewer's color scheme.
-- The AICoder mark is the approved **A** brand symbol, not the experimental conversation-bubble icon.
-- All repositories featured in the README were verified public when authored. Do not add private repository names or personal contact details without checking publication intent.
-- The SVG has an accessible title/description, while the README keeps identity and project descriptions available as text outside the image.
-- The identity lockup follows **AICoder / AI 码人士** naming and the brand motto **用 AI，把想法变成作品。**
-- If a rendering issue appears, `hero-light.svg` serves as the image fallback.
-
-Changes should maintain readable contrast in both themes and keep the headline clear at GitHub profile widths.
+When editing, keep the two themes aligned. Check the compact and wide variants on the profile and verify that each project and guide link is public. The wide light SVG is the fallback. The page uses no remote font files, scripts or tracking images.

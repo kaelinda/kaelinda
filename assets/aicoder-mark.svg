@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="AICoder A symbol"><defs><linearGradient id="aicoder-blue" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#2658F7"/><stop offset="55%" stop-color="#386CF6"/><stop offset="100%" stop-color="#1DA5FF"/></linearGradient><linearGradient id="aicoder-mint" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#2BC9CD"/><stop offset="100%" stop-color="#72F1DE"/></linearGradient></defs><path d="M97 395 L250 107 L416 395" fill="none" stroke="url(#aicoder-blue)" stroke-width="79" stroke-linecap="round" stroke-linejoin="round"/><path d="M184 312 L330 255" fill="none" stroke="url(#aicoder-mint)" stroke-width="57" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="AICoder 图形标志 light">
+  <g transform="scale(16)">
+    <path d="M0 28L9.8 5.7Q10.5 4 12.5 4H15Q16.8 4 17.3 5.7L23 24L21 28H17L15.7 24H9.05L7.3 28Z M13 9.5C12 14.4 11 15.7 6.8 16.8C11 17.9 12 19 13 22.3C14 19 15 17.9 19.2 16.8C15 15.7 14 14.4 13 9.5Z" fill="#2454F4" />
+    <path d="M17 28C20.35 28 21.25 23.9 23.95 14H30.35L28.1 22Q26.45 28 22 28Z" fill="#101B39" />
+    <path d="M24.9 10.5L26.72 4H31.93L30.1 10.5Z" fill="#42D4BD" />
+  </g>
+</svg>
