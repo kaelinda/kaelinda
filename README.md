@@ -1,78 +1,44 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-light.svg" alt="Kaelinda · AICoder / AI 码人士 — iOS, Agents, Product & Design" width="100%">
-  </picture>
-</div>
+<p>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/hero-compact-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/hero-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="Kaelinda · AICoder / AI 码人士 · 用 AI，把想法变成作品。" width="100%">
+</picture>
+</p>
 
-<div align="center">
+我是 **Kaelinda**，做 iOS 和 macOS 应用，也写 AI 编程笔记。
 
-**用 AI，把想法变成作品。**
+## 作品精选
 
-iOS Developer · AI & Agent Builder · Product-minded Maker
+<p>
+  <a href="https://github.com/kaelinda/mic-phone"><img src="./assets/projects/mic.svg" width="48" align="left" alt=""><strong>Mic Phone</strong></a> &nbsp;<sub>iPhone + Mac</sub><br>
+  按住 iPhone 说话，用 Mac 的输入法把语音转成文字。
+</p>
 
-[代表项目](#selected-work) · [正在探索](#what-im-exploring) · [AI 编程指南](https://github.com/kaelinda/aicoding-guide-book)
+<p>
+  <a href="https://github.com/kaelinda/print-assistant-ios"><img src="./assets/projects/scan.svg" width="48" align="left" alt=""><strong>Print Assistant</strong></a> &nbsp;<sub>SwiftUI</sub><br>
+  扫描证件正反面，排到一张 A4 纸上，加水印后打印。
+</p>
 
-</div>
+<p>
+  <a href="https://github.com/kaelinda/content-dashboard"><img src="./assets/projects/hub.svg" width="48" align="left" alt=""><strong>Content Hub</strong></a> &nbsp;<sub>MCP</sub><br>
+  集中管理多个 Agent 的稿件、来源和发布记录。
+</p>
 
-<br>
+<p>
+  <a href="https://github.com/kaelinda/content-gen-skills"><img src="./assets/projects/write.svg" width="48" align="left" alt=""><strong>Content Gen Skills</strong></a> &nbsp;<sub>Python</sub><br>
+  让 Agent 校对公众号文稿、排版并生成封面。
+</p>
 
-你好，我是 **Kaelinda**，也在打造技术创作者品牌 **AICoder / AI 码人士**。
+## AI 编程指南
 
-我关注的不只是“AI 能生成什么”，更关心**如何把想法变成可运行、可验证、可交付的产品**。从原生 iOS 体验到多 Agent 协作，从工具链到产品设计，持续动手、迭代并分享过程。
+新建一条待办，关掉 App 再打开，它还在吗？
 
-## Selected Work
+我在 **[AI Coding Guide Book](https://github.com/kaelinda/aicoding-guide-book)** 里用一个 SwiftUI 小项目，带你从描述需求开始，一步步写代码、验证结果、排查问题。
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>01 · AGENT INFRASTRUCTURE</sub>
-      <h3><a href="https://github.com/kaelinda/content-dashboard">Content Hub ↗</a></h3>
-      <p>为多 Agent 构建的私有内容数据中枢：统一来源、版本、不可变产物与发布台账。</p>
-      <sub>Next.js · TypeScript · PostgreSQL · MCP</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>02 · APP CRAFT</sub>
-      <h3><a href="https://github.com/kaelinda/print-assistant-ios">Print Assistant ↗</a></h3>
-      <p>原生 iOS 文档扫描与打印工具：OCR、PDF 处理、证件照和身份证 A4 排版。</p>
-      <sub>SwiftUI · VisionKit · Vision · PDFKit</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>03 · KNOWLEDGE SHARING</sub>
-      <h3><a href="https://github.com/kaelinda/aicoding-guide-book">AI Coding Guide Book ↗</a></h3>
-      <p>为 iOS 开发者整理的 AI 编程实践路径：从工具入门，到 Agent、MCP 与协作工作流。</p>
-      <sub>AI Coding · iOS · Developer Education</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>04 · CREATOR WORKFLOW</sub>
-      <h3><a href="https://github.com/kaelinda/content-gen-skills">Content Gen Skills ↗</a></h3>
-      <p>Codex / Claude Code 共用的内容生产 Skill：资料采集、中文质检、主题渲染与封面生成。</p>
-      <sub>Agent Skills · Python · Publishing</sub>
-    </td>
-  </tr>
-</table>
+[待办 App](https://github.com/kaelinda/aicoding-guide-book/blob/main/docs/基础篇/03-第一个项目/README.md) · [Codex 实战](https://github.com/kaelinda/aicoding-guide-book/blob/main/docs/实战篇/03-Codex实战/README.md) · [排错案例](https://github.com/kaelinda/aicoding-guide-book/blob/main/docs/实战篇/04-失败案例与修复/README.md)
 
-## What I'm Exploring
+---
 
-**AI Engineering** — Agent workflows, tool calling, MCP, safe automation and repeatable evaluations.
-
-**Apple Platforms** — SwiftUI, thoughtful interactions, accessibility and native application craft.
-
-**Product & Design** — Small, useful products with clear information hierarchy and refined details.
-
-## Principles
-
-> **Make it useful. Make it understandable. Make it real.**
->
-> 先定义问题，再验证方案。重视可复现的流程、诚实的边界，以及可交付的代码。
-
-<div align="center">
-  <sub>Explore the code · Learn by building · Keep refining</sub>
-  <br><br>
-  <a href="https://github.com/kaelinda/aicoder"><b>AICoder Project</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/kaelinda?tab=repositories"><b>All Repositories</b></a>
-</div>
+[AICoder 个人网站源码](https://github.com/kaelinda/aicoder) · [全部仓库 ↗](https://github.com/kaelinda?tab=repositories)

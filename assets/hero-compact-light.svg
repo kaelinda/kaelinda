@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Kaelinda · AICoder / AI 码人士</title>
+  <desc id="desc">用 AI，把想法变成作品。</desc>
+  <defs>
+    <clipPath id="frame"><rect width="720" height="360" rx="24"/></clipPath>
+    <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.6" fill="#DDE6F3"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="720" height="360" fill="#F6F8FD"/>
+    <rect x="448" width="272" height="360" fill="url(#paper)" opacity=".8"/>
+    <g fill="none" stroke="#386CF6" stroke-width="3" opacity="0.94">
+      <path d="M155 419C259 203 432 410 582 288S682 109 800 146"/>
+      <path d="M152.8 428.3C261.1 205.2 439.3 429.4 589.2 289.3S698.1 130.2 807.3 148.1"/>
+      <path d="M150.6 437.7C263.2 207.4 446.7 448.9 596.4 290.7S714.2 151.4 814.7 150.2"/>
+      <path d="M148.3 447C265.3 209.7 454 468.3 603.7 292S730.3 172.7 822 152.3"/>
+      <path d="M146.1 456.3C267.4 211.9 461.3 487.8 610.9 293.3S746.4 193.9 829.3 154.4"/>
+      <path d="M143.9 465.7C269.6 214.1 468.7 507.2 618.1 294.7S762.6 215.1 836.7 156.6"/>
+      <path d="M141.7 475C271.7 216.3 476 526.7 625.3 296S778.7 236.3 844 158.7"/>
+      <path d="M139.4 484.3C273.8 218.6 483.3 546.1 632.6 297.3S794.8 257.6 851.3 160.8"/>
+      <path d="M137.2 493.7C275.9 220.8 490.7 565.6 639.8 298.7S810.9 278.8 858.7 162.9"/>
+      <path d="M135 503C278 223 498 585 647 300S827 300 866 165"/>
+    </g>
+    <g fill="none" stroke="#44DAD1" stroke-width="3.2" opacity="0.95">
+      <path d="M311 464C388 306 535 424 629 296S734 201 829 211"/>
+      <path d="M350 465.2C410.2 316 559.8 425.2 643 291S735 177 839 205"/>
+      <path d="M389 466.5C432.5 326 584.5 426.5 657 286S736 153 849 199"/>
+      <path d="M428 467.8C454.8 336 609.2 427.8 671 281S737 129 859 193"/>
+      <path d="M467 469C477 346 634 429 685 276S738 105 869 187"/>
+    </g>
+    <g id="signature">
+      <path fill="#386CF6" d="M44 86l8 -23h11l-8 23Z"/>
+      <text x="76" y="86" font-family="Inter, Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="31" font-weight="650" fill="#0B1733">AICoder / AI 码人士</text>
+      <text x="38" y="198" font-family="Arial, 'Helvetica Neue', 'Liberation Sans', sans-serif" textLength="350" lengthAdjust="spacingAndGlyphs" font-weight="700" font-size="94" letter-spacing="-4.5" fill="#0B1733">Kaelinda</text>
+      <path fill="#44DAD1" d="M407 198h38v-8h-38Z"/>
+      <text x="44" y="266" font-family="Inter, Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="550" fill="#0B1733">用 AI，把想法变成作品。</text>
+    </g>
+    <circle cx="557" cy="152.0" r="30.56" fill="#F6F8FD"/>
+    <svg id="ai" x="492" y="68" width="160" height="160" viewBox="0 0 512 512">
+      <g transform="scale(16)">
+        <path d="M0 28L9.8 5.7Q10.5 4 12.5 4H15Q16.8 4 17.3 5.7L23 24L21 28H17L15.7 24H9.05L7.3 28Z M13 9.5C12 14.4 11 15.7 6.8 16.8C11 17.9 12 19 13 22.3C14 19 15 17.9 19.2 16.8C15 15.7 14 14.4 13 9.5Z" fill="#2454F4" />
+        <path d="M17 28C20.35 28 21.25 23.9 23.95 14H30.35L28.1 22Q26.45 28 22 28Z" fill="#101B39" />
+        <path d="M24.9 10.5L26.72 4H31.93L30.1 10.5Z" fill="#42D4BD" />
+      </g>
+    </svg>
+  </g>
+</svg>
